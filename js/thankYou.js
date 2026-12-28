@@ -1,7 +1,7 @@
 // Havolalarni faqat qo'shtirnoqlar orasiga qo'ying
-const SHEET_URL = "";
-const TELEGRAM_URL = "";
 
+const SHEET_URL = "https://script.google.com/macros/s/AKfycbxarEPqyyelQBOG7AKmOzgNNCt5yjwmm-9elMp8zq1lAIpSWuzarExgX9oZYFTgrOFeCQ/exec";
+const TELEGRAM_URL = "https://t.me/abdukarim_mirzayev_kanali";
 const title = document.getElementById("statusTitle");
 const text = document.getElementById("statusText");
 const retry = document.getElementById("retry");
